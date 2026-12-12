@@ -1,6 +1,5 @@
 # Thu thập và quản lý log sự cố an ninh mạng bằng ELK Stack
 
-Đề tài Thực tập cơ sở, Học viện Công nghệ Bưu chính Viễn thông (cơ sở TP.HCM), 01/2023.
 
 Xây dựng hệ thống log tập trung: Filebeat/Metricbeat trên máy client gửi dữ liệu về Logstash, lưu vào Elasticsearch và hiển thị trên Kibana (đặt sau Nginx reverse proxy có xác thực).
 
